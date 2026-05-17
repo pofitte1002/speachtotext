@@ -14,6 +14,15 @@ Desktop app for recording speech and showing transcribed text that users can cop
 Build a minimal app that:
 
 1. Records microphone audio.
-2. Converts speech to text.
-3. Shows the text immediately in the app.
-4. Lets the user select, copy, and paste the result.
+2. Allows pause and resume during recording.
+3. Converts the full recording to text when the user clicks finish.
+4. Shows the text in the app.
+5. Lets the user select, copy, and paste the result.
+
+## Run
+
+```powershell
+.\run.ps1
+```
+
+The first run installs Python dependencies and downloads the Whisper model.
