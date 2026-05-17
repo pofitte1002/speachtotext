@@ -1,6 +1,6 @@
 # Speech to Text App
 
-Desktop app for recording speech and showing transcribed text that users can copy and paste.
+Web and desktop app for recording speech and showing transcribed text that users can copy and paste.
 
 ## Planned Stack
 
@@ -22,6 +22,16 @@ Build a minimal app that:
 7. Lets the user select, copy, and paste the result.
 
 ## Run
+
+### Web app
+
+```powershell
+.\run-web.ps1
+```
+
+Open `http://localhost:8000`.
+
+### Desktop app
 
 ```powershell
 .\run.ps1

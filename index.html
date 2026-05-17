@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Speech to Text</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="sidebar" aria-label="저장된 녹음">
+        <div class="sidebar-header">
+          <h1>녹음 기록</h1>
+          <button class="primary-button" id="newRecordingButton" type="button">새 녹음</button>
+        </div>
+        <div class="recording-list" id="recordingList"></div>
+      </section>
+
+      <section class="workspace" aria-label="녹음 작업">
+        <div class="status-row">
+          <div>
+            <p class="eyebrow">상태</p>
+            <p class="status-text" id="statusText">대기 중</p>
+          </div>
+          <div class="support-text" id="supportText">녹음 준비됨</div>
+        </div>
+
+        <div class="controls" aria-label="녹음 제어">
+          <button id="startButton" type="button">녹음 시작</button>
+          <button id="pauseButton" type="button" disabled>일시정지</button>
+          <button id="resumeButton" type="button" disabled>다시 시작</button>
+          <button id="finishButton" type="button" disabled>녹음완료</button>
+          <button id="copyButton" type="button" disabled>복사</button>
+          <button id="clearButton" type="button">지우기</button>
+        </div>
+
+        <textarea id="transcriptBox" spellcheck="false" placeholder="변환된 텍스트"></textarea>
+      </section>
+    </main>
+
+    <div class="menu" id="exportMenu" hidden>
+      <button data-export="txt" type="button">TXT로 저장</button>
+      <button data-export="webm" type="button">오디오 WEBM으로 저장</button>
+      <button data-export="json" type="button">JSON으로 저장</button>
+    </div>
+
+    <script src="./app.web.js"></script>
+  </body>
+</html>
