@@ -15,9 +15,11 @@ Build a minimal app that:
 
 1. Records microphone audio.
 2. Allows pause and resume during recording.
-3. Converts the full recording to text when the user clicks finish.
-4. Shows the text in the app.
-5. Lets the user select, copy, and paste the result.
+3. Converts speech to text while recording is still running.
+4. Saves completed recordings inside the app database.
+5. Shows past recordings on the home screen.
+6. Exports saved recordings as TXT, WAV, or JSON from the home screen.
+7. Lets the user select, copy, and paste the result.
 
 ## Run
 

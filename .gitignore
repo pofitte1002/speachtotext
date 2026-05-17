@@ -21,6 +21,7 @@ Thumbs.db
 Desktop.ini
 
 # Audio / generated data
+app_data/
 recordings/
 *.wav
 *.mp3
